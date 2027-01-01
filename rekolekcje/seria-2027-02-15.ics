@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ksiezowka Zakopane//Rekolekcje kaplanskie//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:rekolekcje-kaplanskie-2027-02-15@ksiezowka.zakopane.pl
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270219
+SUMMARY:Rekolekcje kapłańskie\, Księżówka
+LOCATION:Księżówka\, al. Przewodników Tatrzańskich 2\, 34-500 Zakopane
+DESCRIPTION:Prowadzi: ks. prof. Waldemar Chrostowski. Wielkopostna seria bi
+ blijna. Recepcja: +48 18 201 51 33 (codziennie 8:00–21:00)\, recepcja@ks
+ iezowka.zakopane.pl.
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
